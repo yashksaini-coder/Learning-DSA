@@ -1,0 +1,2 @@
+/home/yks/Learning/DSA-2026/Pascal_triangle/build/CMakeFiles/edit_cache.dir
+/home/yks/Learning/DSA-2026/Pascal_triangle/build/CMakeFiles/rebuild_cache.dir
