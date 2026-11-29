@@ -5,7 +5,7 @@ int main() {
   ios::sync_with_stdio(false);
   cin.tie(nullptr);
 
-  int n, m;
+  int n;
   cin >> n;
 
   int pos = 0, neg = 0, even = 0, odd = 0;
@@ -24,10 +24,14 @@ int main() {
     else
       odd++;
   }
-  cout << "Positive Integers: " << pos << endl;
-  cout << "Negative Integers: " << neg << endl;
-  cout << "Even Integers: " << even << endl;
-  cout << "Odd Integers: " << odd << endl;
+  // cout << "Positive Integers: " << pos << endl;
+  // cout << "Negative Integers: " << neg << endl;
+  // cout << "Even Integers: " << even << endl;
+  // cout << "Odd Integers: " << odd << endl;
+  cout << pos << endl;
+  cout << neg << endl;
+  cout << even << endl;
+  cout << odd << endl;
 
   return 0;
 }
