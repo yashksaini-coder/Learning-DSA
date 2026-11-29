@@ -1,2 +1,8 @@
+# Ignore everything, then re-allow directories and any file with an extension.
+# Net effect: extensionless files (compiled executables) are ignored.
+*
+!*/
+!*.*
+
 *.o
 *.out
