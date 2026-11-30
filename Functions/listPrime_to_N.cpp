@@ -1,29 +1,36 @@
-#include <bits/stdc++.h>
+#include <iostream>
 using namespace std;
 
-void listPrime(int n) {
-  for (int i = 2; i * i <= n; i++) {
-    if (n % i == 0) {
-      cout << i << " ";
-      // Divide out all occurrences of i so multiples aren't printed later
-      while (n % i == 0) {
-        n /= i;
-      }
+bool isPrime(int x) {
+  if (x < 2)
+    return false;
+  for (int d = 2; d * d <= x; ++d) {
+    if (x % d == 0) {
+      return false;
     }
   }
-  // If n is still > 1, the remaining value is a prime factor > sqrt(n)
-  if (n > 1) {
-    cout << n;
+  return true;
+}
+
+void printPrimesUpTo(int n) {
+  bool first = true;
+  for (int x = 2; x <= n; ++x) {
+    if (isPrime(x)) {
+      if (!first) {
+        cout << ' ';
+      }
+      cout << x;
+      first = false;
+    }
   }
+  cout << '\n';
 }
 
 int main() {
-  ios::sync_with_stdio(false);
-  cin.tie(nullptr);
-
   int n;
-  if (cin >> n) {
-    listPrime(n);
-  }
+  cin >> n;
+
+  printPrimesUpTo(n);
+
   return 0;
 }
